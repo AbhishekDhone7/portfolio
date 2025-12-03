@@ -1,0 +1,113 @@
+/* CHANGED: Added professional styling + animations */
+
+/* Root theme */
+:root {
+  --bg: #f7f8fa;
+  --text: #1c1e21;
+  --primary: #4f46e5;
+  --card-bg: #ffffff;
+  --shadow: 0 4px 20px rgba(0,0,0,0.08);
+  --radius: 12px;
+  --transition: 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  background: linear-gradient(135deg, #eef2ff, #fdfdfd);
+  font-family: "Poppins", sans-serif;
+}
+
+
+/* Layout */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.nav a:hover {
+  color: var(--primary);
+}
+
+/* Cards */
+.grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.12);
+}
+
+.card img {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+/* Form */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: var(--radius);
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #4338ca;
+}
+
+/* Animations */
+.fadein {
+  animation: fadein 0.6s ease-out;
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(10px);}
+  to { opacity: 1; transform: translateY(0);}
+}

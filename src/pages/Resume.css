@@ -1,0 +1,19 @@
+.resume {
+  padding: 70px;
+  text-align: center;
+  color: white;
+}
+
+.resume-btn {
+  padding: 12px 25px;
+  background: #00e4ff;
+  border-radius: 8px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  transform: scale(1.1);
+}

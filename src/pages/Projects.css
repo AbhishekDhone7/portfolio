@@ -1,0 +1,18 @@
+.projects {
+  padding: 70px;
+  background: #11141a;
+  color: white;
+}
+
+.project-card {
+  background: #1a1f29;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  background: #00e4ff22;
+}
